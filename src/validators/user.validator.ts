@@ -21,7 +21,8 @@ export const createUserSchema = z.object({
   email: z.email().optional(),
   address: addressSchema.optional(),
   // θέλει αλλαγή είχαμε phoneSchema.optional() άρα object, θέλει array 
-  phone: z.array(phoneSchema.optional()),
+  // phone: z.array(phoneSchema.optional()),
+  phone: phoneSchema.optional(),
   roles: z.array(z.string()).optional()
 })
 
